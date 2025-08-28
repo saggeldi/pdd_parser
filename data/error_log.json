@@ -1,0 +1,5 @@
+{
+  "timestamp": "2025-08-27T13:54:22.784Z",
+  "error": "Body is unusable",
+  "stack": "TypeError: Body is unusable\n    at specConsumeBody (node:internal/deps/undici/undici:5560:15)\n    at _Response.json (node:internal/deps/undici/undici:5462:18)\n    at fetchPro (/Users/shageldi/Documents/fetch/pdd_f.js:33:35)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+}

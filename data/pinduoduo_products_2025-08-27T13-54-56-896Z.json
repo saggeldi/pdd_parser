@@ -1,0 +1,2478 @@
+{
+  "header_list": {
+    "headers": [],
+    "enable": true
+  },
+  "server_time": 1756302897,
+  "org": 2,
+  "search_ext": {
+    "prefetch_goods_scene": "0"
+  },
+  "is_repeated": true,
+  "support_feat": 8,
+  "dynamic_filter_bars": {
+    "outside_filter": [],
+    "logo_filter": [],
+    "sort": [
+      {
+        "dataReport": {
+          "impr": {
+            "parameter": {
+              "type": "mult"
+            },
+            "page_el_sn": "470319"
+          }
+        },
+        "style": 2,
+        "type": "sort",
+        "items": [
+          {
+            "name": "综合",
+            "dataReport": {
+              "click": {
+                "parameter": {
+                  "type": "default"
+                },
+                "page_el_sn": "470319"
+              }
+            },
+            "detail": "综合排序",
+            "value": "default",
+            "selected": true
+          },
+          {
+            "name": "好评",
+            "dataReport": {
+              "click": {
+                "parameter": {
+                  "type": "_hotcomment"
+                },
+                "page_el_sn": "470319"
+              }
+            },
+            "detail": "好评排序",
+            "value": "_hotcomment",
+            "selected": false
+          }
+        ]
+      },
+      {
+        "name": "销量",
+        "dataReport": {
+          "click": {
+            "parameter": {
+              "type": "_sales"
+            },
+            "page_el_sn": "470319"
+          }
+        },
+        "style": 1,
+        "type": "sort",
+        "items": [],
+        "value": "_sales"
+      },
+      {
+        "name": "价格",
+        "style": 3,
+        "type": "sort",
+        "items": [
+          {
+            "name": "",
+            "dataReport": {
+              "click": {
+                "parameter": {
+                  "type": "price"
+                },
+                "page_el_sn": "470319"
+              }
+            },
+            "value": "price",
+            "selected": false
+          },
+          {
+            "name": "",
+            "dataReport": {
+              "click": {
+                "parameter": {
+                  "type": "_price"
+                },
+                "page_el_sn": "470319"
+              }
+            },
+            "value": "_price",
+            "selected": false
+          }
+        ]
+      },
+      {
+        "style": 5,
+        "type": "split",
+        "items": []
+      },
+      {
+        "name": "筛选",
+        "dataReport": {
+          "click": {
+            "parameter": {
+              "type": "filter_old"
+            },
+            "page_el_sn": "470418"
+          }
+        },
+        "style": 4,
+        "type": "filter_old",
+        "items": []
+      }
+    ]
+  },
+  "empty_reason": 0,
+  "opt_tab": [
+    {
+      "tab_name": "全部",
+      "opt_id": 999999
+    },
+    {
+      "opt_name": "酱菜",
+      "opt_id": 9489
+    },
+    {
+      "opt_name": "鸭肉",
+      "opt_id": 9483
+    },
+    {
+      "opt_name": "带鱼",
+      "opt_id": 24117
+    },
+    {
+      "opt_name": "黄瓜",
+      "opt_id": 24116
+    },
+    {
+      "opt_name": "人参果",
+      "opt_id": 21494
+    }
+  ],
+  "query_mode": 0,
+  "filter": {
+    "mixed_sidebars": [],
+    "price": [
+      {
+        "start": "0",
+        "end": "29"
+      },
+      {
+        "start": "29",
+        "end": "46"
+      },
+      {
+        "start": "46",
+        "end": "71"
+      },
+      {
+        "start": "71",
+        "end": "-1"
+      }
+    ],
+    "property": [],
+    "promotion_list": [],
+    "not_show_price": false,
+    "property_style": 1,
+    "brand_sidebars": []
+  },
+  "is_black": false,
+  "total": 300,
+  "goods_list": [
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://t00img.yangkeduo.com/goods/images/2020-09-02/795c9637f45e741566b3099441f3aec8.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://t00img.yangkeduo.com/goods/images/2020-09-02/926528ac39e053a6ac259cf751037c34.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2020-09-02/b072be20-b778-47c6-b8d7-10bfe8b5c6dc.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 27,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 19206,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "未发货秒退",
+          "text_color": "#9C9C9C",
+          "type": 24,
+          "tag_track_info": "1&24",
+          "height": 0
+        }
+      ],
+      "activity_type": 3,
+      "couponPromPriceNoPlat": 19206,
+      "mall_id": 585092546,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼31斤",
+      "link_url": "goods.html?goods_id=172829541566&_oak_rcto=YWIT78yFbPcLEqjIitiV23bv1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "192.06",
+      "goods_name": "青岛海鲜整箱10斤带鱼新鲜冷冻整条鲜活冰鲜水产野生大带鱼刀鱼",
+      "is_app": 0,
+      "sales_tip": "全店已拼5.3万件",
+      "couponPromoPrice": 19206,
+      "imageSelect": -1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 172829541566,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 19206,
+      "list_type": 0,
+      "normal_price": 20800,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 20900,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&24"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2020-09-02/b072be20-b778-47c6-b8d7-10bfe8b5c6dc.jpeg.a.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 180,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": -1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2025-02-25/57351741-15ff-4acf-ab31-37b685848fce.png",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2025-02-25/57351741-15ff-4acf-ab31-37b685848fce.png",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-02-25/57351741-15ff-4acf-ab31-37b685848fce.png",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 600,
+      "tag_style": 1,
+      "iconIds": [
+        10015
+      ],
+      "adid": 6987836193,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 7999,
+      "tag_list": [
+        {
+          "text": "好评超97%同款",
+          "text_color": "#E02E24",
+          "type": 50,
+          "tag_track_info": "999&50"
+        },
+        {
+          "width": 0,
+          "text": "旗舰店",
+          "text_color": "#E02E24",
+          "type": 10022,
+          "tag_track_info": "2&10022",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "正品险",
+          "text_color": "#9C9C9C",
+          "type": 36,
+          "tag_track_info": "1&36",
+          "height": 0
+        }
+      ],
+      "activity_type": 0,
+      "couponPromPriceNoPlat": 7999,
+      "mall_id": 784969372,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢4800袋",
+      "link_url": "goods.html?goods_id=658899978706&_oak_rcto=YWKz8Ta5PTBVlyi7dGmgCiuA1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2025-02-25%2F57351741-15ff-4acf-ab31-37b685848fce.png&_oak_gallery_token=c4c6261a0987e6f1a3d7bd544f97f3ba&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "79.99",
+      "goods_name": "【8袋】天海藏香酥带鱼段300g/袋 外酥里嫩色泽金黄大段方便速食",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": true,
+        "pkinfo": "WjcyNwblzJgH/7yUMkId5EYR8rNBlic39HlZ+YYYMsn1e8UF2PYTNOqi6V11li0HyH8U28/NcjWNdTd0ACdCIzD0Nt6CYJgyS+woWlTVSlpW9a85DJa5w1W31EMfplfSZ0QIjlUEtX09GkFHrKZytXsUnxZ2TfWs7OJ/2LaMlqk=",
+        "pubinfo": "{\"item\":\"fvDsNo45BnGeok0aI2zsb366C2d6caaOHT5EuQh/6TnTAqtFedNgYNr5ggwB7MwtDEljkdCQJyDJVJ3LZntxz8qrfbXLkr0lb0F1dPixo1vQrrxgRTboBwdvToOddN61HqqZkEmnuLZlboZHSysgnGUlMnbz4NEgA5UToKY2kltJ36iNPiN0cSgmrfjmAdJUblqp4/3cnU63A4GJ9Ejk0h8HdXPA/qmy3rA0m/fMHF2FZwi97L9Wvyd1Vx6d4fK34cs5O8v8J3rTOQNuuUcKEfr5ZwEwVTyAZydu53B7my+JSK+YBtnpyW/GJZnwf/KYkpAqpet9S4aZTUZHNw7/7CQdhwTnvH+5kK59pNaDTgi5+UNETvmi2o3wI/C6SzxkzvDOvS6KNN+cv7pP6CUV9F7acHbCtZgTweaD6nI3vFqtXjbA08vw3OvC5CWSLPrr3up1MiBzkPFrvttjy5KxXA3fl0KxBWNi3Ns3PLcJZX5b8wo15BLOFKNCLsO6Zr8LBjTVdgnN5uvkG9FZMr3QOEekjM7wbmwlwxOhQtKg2OU\\u003d\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "DeI73WWTzMAhX6DyVZHBRYfqQB2APKa1TG7U5r+KpccUfSJ/hog+kCFOLNhNZ3lcf9V/c8islLbK2Ps6gK4GDbkbKG2wWxWKOXjcz1rjelXLhEUiX7g+R2UB975ztxv6yvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":6987836193,\"is_tr\":1}",
+        "mark": "mEs2JLjaJ64kaShyHsC6/7mP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼130万+件",
+      "couponPromoPrice": 7999,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 658899978706,
+      "existingCouponSourceType": 0,
+      "brand_id": 141758,
+      "quality": 0,
+      "minOnSaleGroupPrice": 7999,
+      "list_type": 0,
+      "normal_price": 9999,
+      "price_display_style": 0,
+      "icon_list": [
+        {
+          "width": 156,
+          "id": 10015,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/mms_static/2019-12-04/7cd72b60-b17f-4862-b50e-76b0fbe81895.gif",
+          "height": 45
+        }
+      ],
+      "market_price": 10000,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "2&10022",
+          "1&9",
+          "1&36"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 181,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": true,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-02-25/57351741-15ff-4acf-ab31-37b685848fce.png",
+        "image_id": 1223126871998,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2020-09-08/bdb16aad-9c55-42b7-a268-65ac332c9432.jpeg.a.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2020-09-08/bdb16aad-9c55-42b7-a268-65ac332c9432.jpeg.a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2020-09-08/bdb16aad-9c55-42b7-a268-65ac332c9432.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 441,
+      "short_goods_name_id": 11,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 4740,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "旗舰店",
+          "text_color": "#E02E24",
+          "type": 10022,
+          "tag_track_info": "2&10022",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 101,
+      "couponPromPriceNoPlat": 4740,
+      "mall_id": 648411054,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢1949斤",
+      "link_url": "goods.html?goods_id=689255143878&_oak_rcto=YWI9cB5JVChFnzO2eXbfjlIK1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2020-09-08%2Fbdb16aad-9c55-42b7-a268-65ac332c9432.jpeg.a.jpeg&_oak_gallery_token=24e92226420f2b2b71451d1180bfa4bc&_oc_refer_ad=0",
+      "merchant_type": 3,
+      "price_info": "47.4",
+      "goods_name": "新鲜带鱼整条正宗深海鲜活冷冻带鱼超大带鱼特宽小眼海捕带鱼批发",
+      "is_app": 0,
+      "sales_tip": "全店已拼9.5万件",
+      "couponPromoPrice": 4740,
+      "imageSelect": 1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 689255143878,
+      "existingCouponSourceType": 0,
+      "brand_id": 1047831,
+      "quality": 0,
+      "minOnSaleGroupPrice": 4740,
+      "list_type": 0,
+      "normal_price": 6990,
+      "price_display_style": 0,
+      "short_goods_name": "超大带鱼特宽",
+      "icon_list": [],
+      "market_price": 13090,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 2,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "2&10022",
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 3,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2020-09-08/bdb16aad-9c55-42b7-a268-65ac332c9432.jpeg.a.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 182,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": 1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/gaudit-image/2025-08-23/92380993293fc5899a3365d066392042.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/gaudit-image/2025-08-23/98045cd7cd2f97e3de6cc93f667e8db0.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-06-17/2fbe88d4-8552-4e8b-964c-d63656e6a1f8.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 7,
+      "short_goods_name_id": 10,
+      "tag_style": 1,
+      "iconIds": [
+        20013
+      ],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 1998,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 101,
+      "couponPromPriceNoPlat": 1998,
+      "mall_id": 348855385,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢26斤",
+      "link_url": "goods.html?goods_id=801229002190&_oak_rcto=YWJNebpqSIrZtUWKBggU8UrR1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "19.98",
+      "goods_name": "特大号新鲜带鱼中段冷冻超宽刀鱼段深海鱼油炸带鱼特大号特宽便宜",
+      "is_app": 0,
+      "sales_tip": "全店已拼1.1万件",
+      "couponPromoPrice": 1998,
+      "imageSelect": -1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 801229002190,
+      "existingCouponSourceType": 0,
+      "brand_id": 10619512,
+      "quality": 0,
+      "minOnSaleGroupPrice": 1998,
+      "list_type": 0,
+      "normal_price": 10000,
+      "price_display_style": 0,
+      "short_goods_name": "特宽带鱼段新鲜冷冻",
+      "icon_list": [
+        {
+          "width": 123,
+          "id": 20013,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/oms_img_ng/2025-08-12/ec4aaab4-3229-454f-ab0f-2ba79c046408.png",
+          "height": 45
+        }
+      ],
+      "market_price": 12541,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-06-17/2fbe88d4-8552-4e8b-964c-d63656e6a1f8.jpeg.a.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 183,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": -1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2025-05-04/0064220c-fa97-4bf3-b642-0ea0ae36c0b4.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2025-05-04/0064220c-fa97-4bf3-b642-0ea0ae36c0b4.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-05-04/0064220c-fa97-4bf3-b642-0ea0ae36c0b4.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 909,
+      "short_goods_name_id": 13,
+      "tag_style": 1,
+      "iconIds": [
+        20013
+      ],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 1869,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "未发货秒退",
+          "text_color": "#9C9C9C",
+          "type": 24,
+          "tag_track_info": "1&24",
+          "height": 0
+        }
+      ],
+      "activity_type": 101,
+      "couponPromPriceNoPlat": 1869,
+      "mall_id": 488530663,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢1954斤",
+      "link_url": "goods.html?goods_id=742631891273&_oak_rcto=YWJbGoARWptPr4viNIG4aeAA1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2025-05-04%2F0064220c-fa97-4bf3-b642-0ea0ae36c0b4.jpeg&_oak_gallery_token=a2adae0a90f204e120ef8758fd2b2ba6&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "18.69",
+      "goods_name": "【海蚂蚁生鲜】精选带鱼段野生海捕带鱼无冰净重新鲜正宗中段",
+      "is_app": 0,
+      "sales_tip": "全店已拼6087件",
+      "couponPromoPrice": 1869,
+      "imageSelect": 1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 742631891273,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 1869,
+      "list_type": 0,
+      "normal_price": 2200,
+      "price_display_style": 0,
+      "short_goods_name": "野生带鱼段无冰",
+      "icon_list": [
+        {
+          "width": 123,
+          "id": 20013,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/oms_img_ng/2025-08-12/ec4aaab4-3229-454f-ab0f-2ba79c046408.png",
+          "height": 45
+        }
+      ],
+      "market_price": 6900,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 2,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&24"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-05-04/0064220c-fa97-4bf3-b642-0ea0ae36c0b4.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 184,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": 1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2024-11-28/99447880-a402-4b69-9bf5-dfc996839933.jpeg.a.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2024-11-28/99447880-a402-4b69-9bf5-dfc996839933.jpeg.a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2024-11-28/99447880-a402-4b69-9bf5-dfc996839933.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 3091,
+      "tag_style": 1,
+      "iconIds": [
+        0,
+        20013
+      ],
+      "adid": 7100721421,
+      "event_type": 2,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 6530,
+      "tag_list": [
+        {
+          "text": "好评超94%同款",
+          "text_color": "#E02E24",
+          "type": 50,
+          "tag_track_info": "999&50"
+        },
+        {
+          "width": 36,
+          "text": "小编推荐",
+          "text_color": "#E02E24",
+          "type": 10008,
+          "tag_track_info": "2&10008",
+          "url": "https://funimg.pddpic.com/hot_friends/2020-10-27/78c3afa5-2332-4143-bd03-692db0585115.png.slim.png",
+          "height": 36
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 1,
+      "couponPromPriceNoPlat": 6530,
+      "mall_id": 589761701,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢2.2万+斤",
+      "link_url": "goods.html?goods_id=677960941861&_oak_rcto=YWKac1__lM315jxK13IWgoXc1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2024-11-28%2F99447880-a402-4b69-9bf5-dfc996839933.jpeg.a.jpeg&_oak_gallery_token=7c7a7dd8fd8bacd8240a4176c15ccf39&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "65.3",
+      "goods_name": "新鲜净重无冰东海带鱼冷冻整条野生小眼批发正宗刀鱼鲜活整箱海鲜",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": false,
+        "pkinfo": "jqbnhTNxt1cwb2scz0ezmSzfUpBSwBY3Rx3E2+z322VgfHZS/vPjxnzgfK9BsImAe2k3X0n2v1BZb93kgNposYhzrF458Oqg0EsaFBnLmAwcrszSDxZ8WGhXxado8wCcjx6doaN2/kvzE6LsLyHiNC4uEnJto7ByKMXG9cDgbzI=",
+        "pubinfo": "{\"item\":\"azhDI/gTnB7Pbv5tcnu8QkFPiNyo3DIavnfQ+Hjvl7bZH9OA72PX1dtsEfr9CnGXF27tGBPL2j27epLfyQHqyEtMxtMqrVwE7YbObpNMmmh0gWnxCJRhxTpbFW3Gf4acz7JVulb1kxcmaFeDTYDfJdTB9iPTzUriYHCpcnewZIBsFNvCPUKKGmWo6ijWCuNxCO2zjFr5/v7/4YXRDoJphBpyP4czXXCa6VifoBd20y1hOIAeoKzszjFqjnx+46SafJGfQwR2DdGIqNLvfPGV3Ga901iwV+oYMq6Eba5EPKBXs6j/vV/tbSWqLq1raYfEf8aw7riUjTklT2ptR+OfEtpn7oB0oCoESFinrSKCEH9zrNIJhwgmI4Or3pLExCEiLQD5aF3fhQZcWtAWROhxOSGG7Ey5pCZei/x4D22NAvVRcpGMr+z1p4Wv8+BGS0Ru\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "QED2Uyma1an7mgpW8e7DJUIj695yEsUhINpi88jrzz4J2F4rpJjmFpEHR9Bhxi8yLA0D0b2U+KQhAOIMCZWJ67kbKG2wWxWKOXjcz1rjelWUijY60DypwZ6wthmmAcygyvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":7100721421,\"is_tr\":1}",
+        "mark": "eSRu+Wh4K9ckI584t9FGMLmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼500万+件",
+      "couponPromoPrice": 6530,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 677960941861,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 6530,
+      "list_type": 0,
+      "normal_price": 12100,
+      "price_display_style": 0,
+      "icon_list": [
+        {
+          "width": 81,
+          "id": 0,
+          "tagSeries": 2,
+          "url": "https://funimg.pddpic.com/hot_friends/8c0d811f-8173-4059-90b8-bd7704f00f05.png",
+          "height": 42
+        },
+        {
+          "width": 123,
+          "id": 20013,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/oms_img_ng/2025-08-12/ec4aaab4-3229-454f-ab0f-2ba79c046408.png",
+          "height": 45
+        }
+      ],
+      "market_price": 14000,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "2&10008",
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 185,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": false,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2024-11-28/99447880-a402-4b69-9bf5-dfc996839933.jpeg.a.jpeg",
+        "image_id": 1247588635274,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://commimg.pddpic.com/ad-promotion/2025-04-22/bd14cf39-3f1d-43cf-9f1b-3375b5ffbcd4.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://commimg.pddpic.com/ad-promotion/2025-04-22/bd14cf39-3f1d-43cf-9f1b-3375b5ffbcd4.jpeg",
+      "hd_url": "https://commimg.pddpic.com/ad-promotion/2025-04-22/bd14cf39-3f1d-43cf-9f1b-3375b5ffbcd4.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 2130,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 7532540110,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 2979,
+      "tag_list": [
+        {
+          "text": "好评超99%同款",
+          "text_color": "#E02E24",
+          "type": 50,
+          "tag_track_info": "999&50"
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "未发货秒退",
+          "text_color": "#9C9C9C",
+          "type": 24,
+          "tag_track_info": "1&24",
+          "height": 0
+        }
+      ],
+      "activity_type": 43,
+      "couponPromPriceNoPlat": 2979,
+      "mall_id": 846041904,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼9579袋",
+      "link_url": "goods.html?goods_id=725630918676&_oak_rcto=YWIJwC8nNS0lr74YsXylGcGY1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fcommimg.pddpic.com%2Fad-promotion%2F2025-04-22%2Fbd14cf39-3f1d-43cf-9f1b-3375b5ffbcd4.jpeg&_oak_gallery_token=fdfa39f18c6af4f7994553ce19a2042c&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "29.79",
+      "goods_name": "【免洗免处理带鱼段】5去小眼带鱼中段刀鱼新鲜野生海捕海鲜水产",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": false,
+        "pkinfo": "H9CIVpmYIOUFZ0EcRVDgEbksPyRsZGj1lBhwzHo80exnd+fWLm457jH36FYPYU9JKoQMwCp1ut2IWDgXe481T02aadkolOrS9ifw4QNvk9DtakroW93/Lw7Ze8WpQA24/+Rl9kV1V7cIW8yX7QUZ555zFGsXcKIbVWmzjEQJHsk=",
+        "pubinfo": "{\"item\":\"0K5C6JUkimJdLN2Z9026J/JblCtKHW0bowOMa9XJUbWGOdpjs/j45/UFWn6dZmcd7tVzNe0x/lqHabaM7bLCatlkcljnXkMXzJQb95jlu840TJhAwTioVPR2XAuO8P0svDQmdShqv1E597iUvpbSDdTB9iPTzUriYHCpcnewZIBsFNvCPUKKGmWo6ijWCuNxKmkvnP8JvlraMsPE6JDkKhpyP4czXXCa6VifoBd20y2GS3AP6NBflJtX8GR6m0bvZWL9P+Nu1Hb2xBnshT1ts4d3BpWqFsiZHQrhZDq/Iw/LSieC5WkiWRvMYwobTJFzOwPTK8gXdy/PIzt/9hO9sxQEC7Pi0X8vMO9xHzEu4gRdcZY3D6xSWQQjOWj6D1/FeYjyWx+Xx6uIJn6hpa9ZFqUsjbicbSGy5iJ6L/rprs4si5LTOk7LQWTmFT9SHHFT\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "Tu9Pu+RH5T5s4XxZet7mRxo2acuYgLhu0xLw9D7IoGM2hqu3MK/ARl1O3AHFThQ71JUF/BepQHcfMvvAvgYFZrkbKG2wWxWKOXjcz1rjelXjLUGBI304enM3NwNu0BUXyvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":7532540110,\"is_tr\":1}",
+        "mark": "Rd76N35eMqlnJeAA2Cr9irmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼130万+件",
+      "couponPromoPrice": 2979,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 725630918676,
+      "existingCouponSourceType": 0,
+      "brand_id": 12303312,
+      "quality": 0,
+      "minOnSaleGroupPrice": 2979,
+      "list_type": 0,
+      "normal_price": 6800,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 19900,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&24"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 186,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": false,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://commimg.pddpic.com/ad-promotion/2025-04-22/bd14cf39-3f1d-43cf-9f1b-3375b5ffbcd4.jpeg",
+        "image_id": -3182247889030999600,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2024-05-03/39804bc6-6042-4269-bf3c-63e7b01e1402.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2024-05-03/39804bc6-6042-4269-bf3c-63e7b01e1402.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2024-05-03/39804bc6-6042-4269-bf3c-63e7b01e1402.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 397,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 6699831932,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 2490,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 3,
+      "couponPromPriceNoPlat": 2490,
+      "mall_id": 900444291,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼1006斤",
+      "link_url": "goods.html?goods_id=612160026387&_oak_rcto=YWLeaJ6ShF-yM4DvnIXLh5AC1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2024-05-03%2F39804bc6-6042-4269-bf3c-63e7b01e1402.jpeg&_oak_gallery_token=69369f23da71105c6684a8220bae2ed1&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "24.9",
+      "goods_name": "【新鲜带鱼】整箱批发精选鲜活野生带鱼刀鱼整条带鱼冷冻野生海捕",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": true,
+        "pkinfo": "f1jcXw3OMpwVqMQ+xj1GHo4Z8zY3mraBMGzb8Yx5JLKY54X2VHxHlU5FWHW5+m67R7Ybq/vWP2DAYZx6Wp28xgUURu/H1gQTw7oW3j1bRBEPvLbnixM0C5ih5c/20BOJv1cFxfGriQTkdysPKo7/r3z5MkhX7FmXRZfGX28KbpA=",
+        "pubinfo": "{\"item\":\"sTkKFgWaR8sdj/jMnj5souL8msoajbwuLvHKLHlKv3HEBsv8eXwMdvfQmQOevwfzKrJUfI5sj/auYTmdCCRiG+LLifq3Gf+qldsF7VyOwGnxSPCT8Gwj0GWVHlAJDQmDDzKBbW8i0VPF+yPuHTdE15DMcGlHacPU6EDt0miVP50PFYFv/jql4RAZmfv0lqhCSwHOVaKlzgvrcP1jdKuVWC4Ktg3+r5i4P7aYbGRlhItzwptND/CDPjsE5R2ATpaV3H/fdu92XGNzRsqxO0F7tJG9NRfwaZPJpefduYaliDjYOFEaCPij2WlAl98XTZvdDm9Nvofi805moHvC7hHaL3t7QUggab+Vbd+mk6soITTJuTjjQl9l0YZEJrfpUDHtspi1ruoZzMpn1b0kwf5ysHoxMpJmj26n3PaU3C2j4b8yEXNn0iz2qEBq97NBZUV4eGAqaxh7qGEQqBrvAmqg4fq9YlouS1R1cLwSMPCXWhT1xSpGhvGLO/JCOMW3CgiM\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "9t25DTLKbd3hJNmkkRj1o3gTi2ZwTWa5D6mFwr4qUZfzeAMuzWYWpK5dWC7qaTHd0DclQprGEgLcAaQ1f0tyPbkbKG2wWxWKOXjcz1rjelVEf1xX+U58aXv3IILoLSUMyvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":6699831932,\"is_tr\":1}",
+        "mark": "3BdyIo3XkCgTUc05sMzHrLmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼310万+件",
+      "couponPromoPrice": 2490,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 612160026387,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 2490,
+      "list_type": 0,
+      "normal_price": 3600,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 13100,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 187,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": true,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2024-05-03/39804bc6-6042-4269-bf3c-63e7b01e1402.jpeg",
+        "image_id": 1168967843348,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://t00img.yangkeduo.com/goods/images/2020-07-11/ff68fea5a1f5bbedf67074a37eda6a35.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://t00img.yangkeduo.com/goods/images/2020-07-11/00de11c6e68a31fe15040e76e5f74ff0.jpeg",
+      "hd_url": "https://t00img.yangkeduo.com/goods/images/2020-07-11/d57b6a56-5e9d-4899-8bb2-a7b9b2b9a352.jpg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 0,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 8990,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 0,
+      "couponPromPriceNoPlat": 8990,
+      "mall_id": 690825557,
+      "need_show_box": false,
+      "downgrade_sale_tips": "",
+      "link_url": "goods.html?goods_id=151086685568&_oak_rcto=YWKDjMwdTNme6yHZol8omoCM1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "89.9",
+      "goods_name": "香海牌带鱼段酥脆可口",
+      "is_app": 0,
+      "sales_tip": "",
+      "couponPromoPrice": 8990,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 151086685568,
+      "existingCouponSourceType": 0,
+      "brand_id": 7893,
+      "quality": 0,
+      "minOnSaleGroupPrice": 8990,
+      "list_type": 0,
+      "normal_price": 9889,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 9989,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://t00img.yangkeduo.com/goods/images/2020-07-11/d57b6a56-5e9d-4899-8bb2-a7b9b2b9a352.jpg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 188,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": 0
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2022-11-24/fc0e05f3-e9e1-4a25-9193-91264e635349.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2022-11-24/fc0e05f3-e9e1-4a25-9193-91264e635349.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2022-11-24/fc0e05f3-e9e1-4a25-9193-91264e635349.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 4913,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 6101785888,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 3690,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 0,
+      "couponPromPriceNoPlat": 3690,
+      "mall_id": 730474997,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼8230袋",
+      "link_url": "goods.html?goods_id=291624743575&_oak_rcto=YWJdofwN9xmokn4xjHt_vn8n1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2022-11-24%2Ffc0e05f3-e9e1-4a25-9193-91264e635349.jpeg&_oak_gallery_token=2c527273c30a2544e1b2219e12bbc976&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "36.9",
+      "goods_name": "【净重】特大号带鱼段东海小眼带鱼中段新鲜带鱼海捕特大带鱼",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": false,
+        "pkinfo": "MY2eb7+N+yVZCaPDi1zK2h8O3AkKjflXD7b4DkZx09pFkUrRMPNwKAhzIkxeXWWUsZVK1StCcIXz8uX8NjlXvjX+txdG/Pye0UbP4IFocgOOtWydWFnS2t5AB9mwrPNXCnhVv+eZZP8rzIi/NkU1rLpEHnsgXOasrH3DPkEKSBM=",
+        "pubinfo": "{\"item\":\"zAZvtVKSLpZI3RagNRAuT1G8OTWDk92+3DLr64LwGx58WMCGHuzZBw9wVFUdIxxwD6bbVSU4cAKBfq5VQo5et4CqKrjzlNBI4OTUuLvlrm/IkAhG9r81rx5YAZmHrw4b9kGlJ/1jqb5NQjqtZcVxEiWCEQTVFkkgLXlfeUGBEECOmxsn98j39m/t3UKCFBV4mmpP14fuqZeBE8yLGYDoSa7C5LExrnlAB8c+md6GLiWQg9njZVzvBBd/zxbYMSnLzIdMhtVWVO+uNgG+3q0TOYkUKV8ay0Vv74OfZwiFOM769l4qQRMEh+4xfAGgz37/DTpHPnlpfrR13NsXoEEGn45mr62W0/7r+ReBGUpYMuYeGRwfJt3GNhvq5jU8mPvnpra85pGbtpSdb/FFGTINg/rCIR9H6ZAJYwVyY2jAbXUJ2+eGkMc40csCZTXlkVqvPKNLneGDO3XUk/jCarO0x6cHTNUX09GEnz5iv/omwRBesZTFPVm/OnjCmzXQi6SkLOF/gtpcgHuSNlbBSlWyV8700rAKY1/bpkuLn756ZkxMmjEWU6liaztjl2LCxkGSaqqHUeyKnXdScpdruAm7OVFykYyv7PWnha/z4EZLRG4\\u003d\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "ZwPi+4WlnNRNpumfgSSkTbZHmDnDlUpnGHqDyyFv8LBiC1mEYn33k6obUtgxP5lY2iAhk8+NponzE1qcvAS2dbkbKG2wWxWKOXjcz1rjelVQZpJSWKrAle21mEMTGNwjyvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":6101785888,\"is_tr\":1}",
+        "mark": "F93U7EVO7TRUT4sMQNcPFbmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼390万+件",
+      "couponPromoPrice": 3690,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 291624743575,
+      "existingCouponSourceType": 0,
+      "brand_id": 748623,
+      "quality": 0,
+      "minOnSaleGroupPrice": 3690,
+      "list_type": 0,
+      "normal_price": 3990,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 11990,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 189,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": false,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2022-11-24/fc0e05f3-e9e1-4a25-9193-91264e635349.jpeg",
+        "image_id": 625707544270,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 2750,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/gaudit-image/2025-03-17/66f3bd207420ab2a0a8f7aa513d73e6f.jpeg",
+      "price_prefix_info": "券后",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/gaudit-image/2025-03-17/4988d9217b36f0a154131ab35119bcb8.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2024-07-29/1ff54003-1d34-4b8a-9b5b-1a2467caeed1.png",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 220,
+      "short_goods_name_id": 4,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 3750,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "立减10元",
+          "text_color": "#E02E24",
+          "type": 5,
+          "tag_track_info": "4&5",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 101,
+      "couponPromPriceNoPlat": 2750,
+      "mall_id": 885599927,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼1610斤",
+      "link_url": "goods.html?goods_id=450629694214&_oak_rcto=YWIT78yFbPcLErtgVtU9hetX1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "27.5",
+      "goods_name": "【畅销款】正宗舟山新鲜野生油炸带鱼冷冻刀鱼带鱼中段一整箱批发",
+      "is_app": 0,
+      "sales_tip": "全店已拼1.3万件",
+      "couponPromoPrice": 2750,
+      "imageSelect": -1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 450629694214,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 3750,
+      "list_type": 0,
+      "normal_price": 4990,
+      "price_display_style": 0,
+      "short_goods_name": "新鲜带鱼一箱",
+      "icon_list": [],
+      "market_price": 9900,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "4&5",
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2024-07-29/1ff54003-1d34-4b8a-9b5b-1a2467caeed1.png",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 2,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 190,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": -1
+      },
+      "price_type": 2
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2025-08-16/22dd0d41-8ced-4e5f-8cb8-054b8ac7de38.jpeg.a.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2025-08-16/22dd0d41-8ced-4e5f-8cb8-054b8ac7de38.jpeg.a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-08-16/22dd0d41-8ced-4e5f-8cb8-054b8ac7de38.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 134,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 8248383901,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 3990,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 3,
+      "couponPromPriceNoPlat": 3990,
+      "mall_id": 480797660,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼134件",
+      "link_url": "goods.html?goods_id=796852932769&_oak_rcto=YWKfdkdLntlgSb72exCJDTsu1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2025-08-16%2F22dd0d41-8ced-4e5f-8cb8-054b8ac7de38.jpeg.a.jpeg&_oak_gallery_token=5d3a400bee0fdddb5cca4411ccef753f&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "39.9",
+      "goods_name": "(顺丰直发)特大带鱼段新鲜去鳞鳃内脏切中段冷冻深海鱼刀鱼",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": false,
+        "pkinfo": "cEJVy1IZSgs1Hq3EDe7Ew02TcY6p3obuABOY4mOLMldzt2Ks9qa8LOzFEccuzbAaTM4075c8ToqLPsqwP6PObpyBfPuMwdEAL+jaC8UxyAfcDa/XevnVIfnHvb7+bpNCra9B1iM4Rsaf6tAExhBGsA8/Yido+5I3T68NeeWBGWs=",
+        "pubinfo": "{\"item\":\"wjNGIh0FiEMcpcRe0LSLCGBEZddg1ylZciKTR4aVwLuv1J7OZWrtVJH07QYm4VikiRmAENVbKyeltWXqtWn/DEyvfPpHf7FaboOX/BuvLJ98mvCZLJKsBNU38WO0IHLyU8HAm6EgoJZURBVJQ+3ieFG0JUElSARGNdyFLQ2sVOd7aNTd9PsP6kE20/VWd/I9Ep7+W7Vr184TuxFhYpFBocCDSiwNol3hG6GGKBSuw6bdUUK2W0pypUtbNp1JpsSkTnmup3lQ+YC6xS4Qd5mhNZM6rJSGXerpcpyer4SQfp5va8ED6ft6r4+r8OidkMiWZM0w5O5g+fkHHcQ7zaqFUjcrFYddfV9Hvzw2K6hMLB3K+cUzSxFKqIddUubFkxsGqfGXaNJfQbuG5LElfa4mA21O/C8TMJ8+qij+Z5XY6/KLBOwzs3MmBp8J35+hEv0MOj0YxFpAKHdNzD4+QBnMyISQnL0pqcrDKGGNw2q7NJ28fr91iVKYIkdhtj/dhEt1tUoDRshhy0KsFxxOWTRxk1FykYyv7PWnha/z4EZLRG4\\u003d\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "2kSdlN61OCp3uXPjnkkpE7actASRTlIfQJ/S5+pgU52du5v+Xj0VEfzxZ2ZBfGaO+qCs470f7cuoZPaZvtCidLkbKG2wWxWKOXjcz1rjelWkv30ouyJVfI5qHJbfXsiByvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":8248383901,\"is_tr\":1}",
+        "mark": "XD2y/yiLDVhXKOVEE0D+3bmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼10万+件",
+      "couponPromoPrice": 3990,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 796852932769,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 3990,
+      "list_type": 0,
+      "normal_price": 5990,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 15804,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 191,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": false,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-08-16/22dd0d41-8ced-4e5f-8cb8-054b8ac7de38.jpeg.a.jpeg",
+        "image_id": 1388007186083,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/gaudit-image/2023-05-03/18fe416c96ac0c1f4207abc1a3447781.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/gaudit-image/2023-05-03/40893fc722bbb8d3559e26b9d6a40218.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2023-03-27/03efed7e-b03f-49eb-8610-4a7dda102e6f.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 358,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 3590,
+      "tag_list": [
+        {
+          "text": "好评超85%同款",
+          "text_color": "#E02E24",
+          "type": 50,
+          "tag_track_info": "999&50"
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 0,
+      "couponPromPriceNoPlat": 3590,
+      "mall_id": 776684223,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢1855斤",
+      "link_url": "goods.html?goods_id=463264495288&_oak_rcto=YWJHLWfD3ft3MjVF0__CL4Zo1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "35.9",
+      "goods_name": "【顺丰包邮】野生大带鱼段大刀鱼段带箱5斤批发中刀鱼段海鲜批发",
+      "is_app": 0,
+      "sales_tip": "全店已拼10万+件",
+      "couponPromoPrice": 3590,
+      "imageSelect": -1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 463264495288,
+      "existingCouponSourceType": 0,
+      "brand_id": 608951,
+      "quality": 0,
+      "minOnSaleGroupPrice": 3590,
+      "list_type": 0,
+      "normal_price": 3800,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 5100,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2023-03-27/03efed7e-b03f-49eb-8610-4a7dda102e6f.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 192,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": -1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/gaudit-image/2025-08-22/a525144592ff649cd14817c55fcabbd2.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/gaudit-image/2025-08-22/35e2222d37c668e0be6b2aa1d8fde054.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-07-31/befd36cb-2410-40ae-be5a-ce6cb9ddae16.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 0,
+      "tag_style": 1,
+      "iconIds": [
+        20013
+      ],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 4290,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "缺重包退",
+          "text_color": "#9C9C9C",
+          "type": 26,
+          "tag_track_info": "1&26",
+          "height": 0
+        }
+      ],
+      "activity_type": 101,
+      "couponPromPriceNoPlat": 4290,
+      "mall_id": 582636000,
+      "need_show_box": false,
+      "downgrade_sale_tips": "",
+      "link_url": "goods.html?goods_id=800660151701&_oak_rcto=YWJbsd4tILdvBw8_J_DBU8Oi1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 3,
+      "price_info": "42.9",
+      "goods_name": "【顺丰上门】特大中段带鱼段新鲜速冻特级深海刀鱼海鲜批发去头尾",
+      "is_app": 0,
+      "sales_tip": "全店已拼3060件",
+      "couponPromoPrice": 4290,
+      "imageSelect": -1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 800660151701,
+      "existingCouponSourceType": 0,
+      "brand_id": 12466455,
+      "quality": 0,
+      "minOnSaleGroupPrice": 4290,
+      "list_type": 0,
+      "normal_price": 7280,
+      "price_display_style": 0,
+      "icon_list": [
+        {
+          "width": 123,
+          "id": 20013,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/oms_img_ng/2025-08-12/ec4aaab4-3229-454f-ab0f-2ba79c046408.png",
+          "height": 45
+        }
+      ],
+      "market_price": 10690,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&26"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 3,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-07-31/befd36cb-2410-40ae-be5a-ce6cb9ddae16.jpeg.a.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 193,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": -1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 2390,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2025-04-25/b3202236-523f-45b3-81f1-1abf91188622.jpeg.a.jpeg",
+      "price_prefix_info": "限1件",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2025-04-25/b3202236-523f-45b3-81f1-1abf91188622.jpeg.a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-04-25/b3202236-523f-45b3-81f1-1abf91188622.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 0,
+      "tag_style": 1,
+      "iconIds": [
+        0,
+        20013
+      ],
+      "adid": 8287721840,
+      "event_type": 2,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 2890,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "首件立减5元",
+          "text_color": "#E02E24",
+          "type": 31,
+          "tag_track_info": "4&31",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 1,
+      "couponPromPriceNoPlat": 2390,
+      "mall_id": 216526707,
+      "need_show_box": false,
+      "downgrade_sale_tips": "",
+      "link_url": "goods.html?goods_id=802917254002&_oak_rcto=YWKQ9a0YTfSUil0e0ci8bf1_1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2025-04-25%2Fb3202236-523f-45b3-81f1-1abf91188622.jpeg.a.jpeg&_oak_gallery_token=f76b1569e1f1b2170363fdb6c1df20bd&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "23.9",
+      "goods_name": "免洗带鱼段四指宽野生中段新鲜冷冻海鲜鱼段特大小眼批发深海刀鱼",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": true,
+        "pkinfo": "Jv63E/FTQKN2faESWy3qoomIDQ9mhB6v7uKEVMuK1j+BA4WGHVni463GZwZ1ov7jH8j3OhpnDbLiyagyephqvWNPs4bssDR3btZ+Y6UQdTVr6pwJKx/pEezzaog3Z8nL9siVoCnhjYGrZi34F/V1ewEQgsrsK1gzREbZmWDT6yA=",
+        "pubinfo": "{\"item\":\"Sr8XYa3Ldn3dX7T8pgvLEuWkRF1mjrmZ9ZdCscS/44VwfF6D0+bjJ971Q7fYoj8Md/47ozcZLD7u0StQleD03fETQ4ijChG5UX0vnZ7/maAVCqt04qTVjk6KFFtuAhJHJeJND3kKeRYrDaoVfJqEPOs1EO51JkXzYzKdNTXDjhkEHlcGd0UHAaf1PrY7pSeu0f1XvQpxVUwnMTD2X+h8XX5Sd/LJnn/1Nw8wg9lBGBRiUUFAjX1tLTOXYvh5jl393H/fdu92XGNzRsqxO0F7tOSQIH114ON/5/0lzPKWSSKrQ4BcH9yreMk2dil8odtDHLgxyRsJcI9NvAK8GaEFEA/WhCM3jNmOsYI+pN3BrvnfCpEPlGhZ0OOHueHkyP7W7Izx9FmK0C7px3HT/uL8XjJzhvzGHwCncu77biuXFOkxfZKn0ooy67ycI4huXITXToV2nrB7iA++B+9hJubRfPO3o+BNaUpsqNifzEDJlckJZ4IJAMQdWgh7vY3a33E6\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "LFq1/BZwsiMPI7p+8rOor4tefjE0AjeemKRA1t89im07uXKI04tgeeFjZuV3ya/39m3WgAP9KDq6SdFv6OZdq8QSPaCI/RJlrxqo78yARz6MPzMkHCYi1mqC36E5tVHtB+Vp0StYjRWPVte0wwVKgQ==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":8287721840,\"is_tr\":1}",
+        "mark": "5qdLeiyNWn8Z1EfXDgcXM7mP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼844件",
+      "couponPromoPrice": 2390,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 802917254002,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 2890,
+      "list_type": 0,
+      "normal_price": 5000,
+      "price_display_style": 0,
+      "icon_list": [
+        {
+          "width": 81,
+          "id": 0,
+          "tagSeries": 2,
+          "url": "https://funimg.pddpic.com/hot_friends/8c0d811f-8173-4059-90b8-bd7704f00f05.png",
+          "height": 42
+        },
+        {
+          "width": 123,
+          "id": 20013,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/oms_img_ng/2025-08-12/ec4aaab4-3229-454f-ab0f-2ba79c046408.png",
+          "height": 45
+        }
+      ],
+      "market_price": 26686,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "4&31",
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 2,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 194,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 2,
+      "need_ad_logo": true,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-04-25/b3202236-523f-45b3-81f1-1abf91188622.jpeg.a.jpeg",
+        "image_id": 1394993287521,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/gaudit-image/2025-07-29/428c29ec6563e8dbd3521933667c5eb3.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/gaudit-image/2025-07-29/fd19a35d9c8564091e44f297c317b067.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-07-29/7a78bb78-0f64-4aba-b8cd-021981bb9cee.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 1,
+      "short_goods_name_id": 8,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 346,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "旗舰店",
+          "text_color": "#E02E24",
+          "type": 10022,
+          "tag_track_info": "2&10022",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "未发货秒退",
+          "text_color": "#9C9C9C",
+          "type": 24,
+          "tag_track_info": "1&24",
+          "height": 0
+        }
+      ],
+      "activity_type": 3,
+      "couponPromPriceNoPlat": 346,
+      "mall_id": 409393145,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼2斤",
+      "link_url": "goods.html?goods_id=787110223630&_oak_rcto=YWJiPajQf9HaGD4fInBZUTMA1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_refer_ad=0",
+      "merchant_type": 3,
+      "price_info": "3.46",
+      "goods_name": "山东特产腌制咸带鱼去头去尾半干带鱼段刀鱼渔民自晒批发咸鱼",
+      "is_app": 0,
+      "sales_tip": "全店已拼10万+件",
+      "couponPromoPrice": 346,
+      "imageSelect": -1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 787110223630,
+      "existingCouponSourceType": 0,
+      "brand_id": 865524,
+      "quality": 0,
+      "minOnSaleGroupPrice": 346,
+      "list_type": 0,
+      "normal_price": 1090,
+      "price_display_style": 0,
+      "short_goods_name": "山东腌制咸带鱼段",
+      "icon_list": [],
+      "market_price": 3880,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 0,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "2&10022",
+          "1&9",
+          "1&24"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 3,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-07-29/7a78bb78-0f64-4aba-b8cd-021981bb9cee.jpeg.a.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 195,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": -1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2022-10-20/2a7c9a87-13d6-40a7-911b-0d2cd471e1e9.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2022-10-20/2a7c9a87-13d6-40a7-911b-0d2cd471e1e9.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2022-10-20/2a7c9a87-13d6-40a7-911b-0d2cd471e1e9.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 1986,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 2500,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 0,
+      "couponPromPriceNoPlat": 2500,
+      "mall_id": 872352093,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢645件",
+      "link_url": "goods.html?goods_id=422177456957&_oak_rcto=YWJNL9mPVfOs3xSqAJAuVIcn1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2022-10-20%2F2a7c9a87-13d6-40a7-911b-0d2cd471e1e9.jpeg&_oak_gallery_token=36266c48588c70b35b10df3fbefa1d8b&_oc_refer_ad=0",
+      "merchant_type": 1,
+      "price_info": "25",
+      "goods_name": "【净重无冰】带鱼整条新鲜野生小眼带鱼正宗带鱼批发整箱刀鱼",
+      "is_app": 0,
+      "sales_tip": "全店已拼1.3万件",
+      "couponPromoPrice": 2500,
+      "imageSelect": 1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 422177456957,
+      "existingCouponSourceType": 0,
+      "quality": 0,
+      "minOnSaleGroupPrice": 2500,
+      "list_type": 0,
+      "normal_price": 3500,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 15100,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 2,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 1,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2022-10-20/2a7c9a87-13d6-40a7-911b-0d2cd471e1e9.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 196,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": 1
+      },
+      "price_type": 0
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2024-09-21/12250239-3b49-48d9-bb64-335c84fad86a.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2024-09-21/12250239-3b49-48d9-bb64-335c84fad86a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2024-09-21/12250239-3b49-48d9-bb64-335c84fad86a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 3059,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 6948611267,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 6600,
+      "tag_list": [
+        {
+          "text": "好评超96%同款",
+          "text_color": "#E02E24",
+          "type": 50,
+          "tag_track_info": "999&50"
+        },
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        },
+        {
+          "width": 0,
+          "text": "顺丰包邮",
+          "text_color": "#9C9C9C",
+          "type": 17,
+          "tag_track_info": "1&17",
+          "height": 0
+        }
+      ],
+      "activity_type": 0,
+      "couponPromPriceNoPlat": 6600,
+      "mall_id": 274625624,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼1.8万+斤",
+      "link_url": "goods.html?goods_id=652314045343&_oak_rcto=YWIJwC8nNS0lr8ptfgetLSwu1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2024-09-21%2F12250239-3b49-48d9-bb64-335c84fad86a.jpeg&_oak_gallery_token=83be965094a2536182468ef52ddb886e&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "66",
+      "goods_name": "特大段野生带鱼批发海鲜水产刀鱼整箱带鱼中段无冰新鲜活小眼带鱼",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": false,
+        "pkinfo": "ifI5JbtrIiTe30EMxRYmHWr/zaFtMvbEC66ZFjAsr/nUyuuJh78vCI0RE8vkkemZ0Qitau6/I+u8jDYayjWsoDZ9YKtGPf5QGQ9HZhoCwlknM8c2Y5sHJlP2r+fKZV5AIuCGHI/9fCGKKnAtN7xMz8HM7P2jEiFcaKk4orYtTpE=",
+        "pubinfo": "{\"item\":\"KCMiE5oppSZYjTtsLfN/Uk2s9Kf7XR3ejb0tSHvfGAPyGryB7H32PWzGovZ0IiCaNIzJ8zAsP93xNb3vUQHtXZbFk5suddOUki7geH+pob5JV5PrBrSr1BHcVGsjpA7sVtFkdMHm9d+asyyaQ+nzlJ7L/lWsyBcitBzha5foDZGqdGyYdolATazx2FM/s7Wqko7AYv3wTm+kT8+dKVZ13YtJN5XapooRv8JD/jlholUz2ZW3K/IjZ1HA3fJn2PaJkHS438H9JbHKezJ/AVg6QwUWM0Caa3CFhjQMwxObhKp3CnIkHtDpjt4Y8Al9zFUbwyFVTwPk3rXv3Czyw9Jv1EIKCB8JxXxVrneY/LaqedcNJyL+57VC1ZAp4cpnIY+2zoHbQapRnuJc+vsMyDt5iV5UnyE6KkDXzrKaosQiMzwsi5LTOk7LQWTmFT9SHHFT\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "PhJLEEtdz4X7gqZNLjmqQK4La0NE/ZO0jf0rCt+FR3Or/Hg5gXTxdi4wxy7hBISre+hb+718K8BtKfvITs3n7LkbKG2wWxWKOXjcz1rjelXpGG4EzF17x1upRirbwUulyvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":6948611267,\"is_tr\":1}",
+        "mark": "80LpBbxeCRbgkHIC4CGabbmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "已拼1.8万+斤",
+      "couponPromoPrice": 6600,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 652314045343,
+      "existingCouponSourceType": 0,
+      "brand_id": 1433167,
+      "quality": 0,
+      "minOnSaleGroupPrice": 6600,
+      "list_type": 0,
+      "normal_price": 6800,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 13300,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9",
+          "1&17"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 197,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": false,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2024-09-21/12250239-3b49-48d9-bb64-335c84fad86a.jpeg",
+        "image_id": 1214841444961,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2025-08-24/7f30936c-f12f-41eb-9b82-42dbaef47edc.jpeg.a.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2025-08-24/7f30936c-f12f-41eb-9b82-42dbaef47edc.jpeg.a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2025-08-24/7f30936c-f12f-41eb-9b82-42dbaef47edc.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 1022,
+      "tag_style": 1,
+      "iconIds": [
+        20013
+      ],
+      "adid": 8283671001,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 1590,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 101,
+      "couponPromPriceNoPlat": 1590,
+      "mall_id": 646883076,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已抢8053斤",
+      "link_url": "goods.html?goods_id=694397047964&_oak_rcto=YWK8fhBNoV21SVvNre_TPF0e1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oc_trace_mark=199&_oc_adinfo=eyJzY2VuZV9pZCI6Mn0=&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2025-08-24%2F7f30936c-f12f-41eb-9b82-42dbaef47edc.jpeg.a.jpeg&_oak_gallery_token=95369ed786420fae52a407b3a2646e6f&_oc_refer_ad=1",
+      "merchant_type": 0,
+      "price_info": "15.9",
+      "goods_name": "【顺丰】二指宽带鱼现切带鱼段二指宽新鲜刀鱼段特级带鱼鲜嫩",
+      "is_app": 0,
+      "ad": {
+        "bkfl": 1,
+        "join_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB",
+        "ad_logo": false,
+        "pkinfo": "j/VzgIUNaQW8/s85diJ1kY/4sHXLcW3Iv9mOKwiyZcyALHlUQ+aie5xcwBDiFOnHLhSyf1CH5isnjJEiGvrcfpeyg1htb0y3RgZPfqQc3a7dIXlC5mIrmiJ9389O4DQsEXP48Hg1vncuqOtJ0UN4nBGR9NmBZgqt6ZFXx7ExUuE=",
+        "pubinfo": "{\"item\":\"uhm3aX0+jx0IEhx75Fg1m9BwsBpwGCf06XyctNRwmm/fC6lEMx8vgfQ+GYStcrGiekf92pUk7fvBWAUT5i4ZlIWnifUWunnZypl9GqEqgztlq5LngQF/Kg/ljiijWxiJatZrJx0U1z6nE+j0WMVcfKtJRpdJ1BwM3RD+PX7lEXz0y+R5ZQSZHedz0paKIBKRhACa40tySxGev9eDTYgvRryI//Qy3FvNP4ESdO660sM59aG4IW4ALHp3+w/0vMybNbxpiC3bxFGVDqdZKHf/C4hct4q28iw5VuTC5xCKDssBVBUEfEcJr8vF389FBuZ78SiDAAGlUFr9dbuoIkUcVTCJyA1ipnLaew6hh5vUy5opKx2U7HWxrfeNnA5IAQB+rUvG5vzuwtk3fc7GMFI2yt2F/YEFFkeMqvI90xsk7MFRcpGMr+z1p4Wv8+BGS0Ru\",\"req\":\"YBLYG/wKK/FRGpTSosYJGw\\u003d\\u003d\"}",
+        "nbid": "STbICEHDazeEy7NFjtLNKnncnQsdWbXKZprp/mk22wsXsADpUCuH6jwKyNADZa60XsiF2GXjOVih1F1MMrdjsbkbKG2wWxWKOXjcz1rjelWptytIsYdMrFbm0/L8LLWqyvoAI9D+0uJLse8bZjMgaw==",
+        "openinfo": "{\"ads_from\":0,\"ad_id\":8283671001,\"is_tr\":1}",
+        "mark": "JQrZ15JYlPTHlA6GMa+M1LmP9e9OkgJ9JiA7sQ4h6JI=",
+        "search_id": "5B77ZXJTz6duzvM-WbUdc-6A6r7DjlyKCG2ys_054pGX3SmtMWblOa_VqFlgKNcB"
+      },
+      "sales_tip": "全店已拼8.6万件",
+      "couponPromoPrice": 1590,
+      "imageSelect": 0,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 694397047964,
+      "existingCouponSourceType": 0,
+      "brand_id": 1537862,
+      "quality": 0,
+      "minOnSaleGroupPrice": 1590,
+      "list_type": 0,
+      "normal_price": 10000,
+      "price_display_style": 0,
+      "icon_list": [
+        {
+          "width": 123,
+          "id": 20013,
+          "tagSeries": 2,
+          "url": "https://commimg.pddpic.com/oms_img_ng/2025-08-12/ec4aaab4-3229-454f-ab0f-2ba79c046408.png",
+          "height": 45
+        }
+      ],
+      "market_price": 30100,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 1,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 0,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "m": "ads",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 198,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130
+      },
+      "price_type": 0,
+      "need_ad_logo": false,
+      "creative_ad_info": {
+        "imageOriginType": 0,
+        "image_url": "https://img.pddpic.com/mms-material-img/2025-08-24/7f30936c-f12f-41eb-9b82-42dbaef47edc.jpeg.a.jpeg",
+        "image_id": 1269173414999,
+        "longSpec": false
+      }
+    },
+    {
+      "promPriceNoPlat": 0,
+      "long_thumb_url": "",
+      "thumb_url": "https://img.pddpic.com/mms-material-img/2024-12-27/c155af49-6ed5-4f0c-a6a9-b04c112a0c3a.jpeg.a.jpeg",
+      "demo_show_fields": {},
+      "hd_thumb_url": "https://img.pddpic.com/mms-material-img/2024-12-27/c155af49-6ed5-4f0c-a6a9-b04c112a0c3a.jpeg.a.jpeg",
+      "hd_url": "https://img.pddpic.com/mms-material-img/2024-12-27/c155af49-6ed5-4f0c-a6a9-b04c112a0c3a.jpeg.a.jpeg",
+      "tag_ext": {
+        "source": "1"
+      },
+      "sales": 685,
+      "tag_style": 1,
+      "iconIds": [],
+      "adid": 0,
+      "event_type": 0,
+      "special_text": {
+        "bg_color": "#80000000",
+        "text_color": "#FFFFFFFF",
+        "img_text": "土库曼斯坦不可配送"
+      },
+      "price": 3690,
+      "tag_list": [
+        {
+          "width": 0,
+          "text": "坏了包赔",
+          "text_color": "#9C9C9C",
+          "type": 9,
+          "tag_track_info": "1&9",
+          "height": 0
+        }
+      ],
+      "activity_type": 3,
+      "couponPromPriceNoPlat": 3690,
+      "mall_id": 646883076,
+      "need_show_box": false,
+      "downgrade_sale_tips": "已拼887斤",
+      "link_url": "goods.html?goods_id=689607018131&_oak_rcto=YWLC0MHPKdyYNq7cdLW3gWfL1oVF4DC7iAjgc7xQ67vXc9Gf2_Dia5Qp&_oak_gallery=https%3A%2F%2Fimg.pddpic.com%2Fmms-material-img%2F2024-12-27%2Fc155af49-6ed5-4f0c-a6a9-b04c112a0c3a.jpeg.a.jpeg&_oak_gallery_token=7cba65caac6e3b979bb261c179818202&_oc_refer_ad=0",
+      "merchant_type": 6,
+      "price_info": "36.9",
+      "goods_name": "国产超大段四指宽带鱼段中段无冰特大号东海小眼带鱼新鲜野生刀鱼",
+      "is_app": 0,
+      "sales_tip": "全店已拼8.6万件",
+      "couponPromoPrice": 3690,
+      "imageSelect": 1,
+      "image_url": "",
+      "need_show_bubble": false,
+      "goods_id": 689607018131,
+      "existingCouponSourceType": 0,
+      "brand_id": 533058,
+      "quality": 0,
+      "minOnSaleGroupPrice": 3690,
+      "list_type": 0,
+      "normal_price": 7900,
+      "price_display_style": 0,
+      "icon_list": [],
+      "market_price": 22000,
+      "p_search": {
+        "list_id": "ffe4jt0yfc",
+        "ept_inf": "nOwPJzUgeLRzIwCYjJb6f4ueEmNgqJ7piVnUTV6sVtGN/fZsNX+PhFDX2Ldqr2X+",
+        "RStyle": 0,
+        "main_img_src": 2,
+        "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+        "rst": 0,
+        "tag_list": [
+          "1&9"
+        ],
+        "cat_id": 8189,
+        "group": "baidu",
+        "s2": "s2_ab",
+        "remoteRegionType": 0,
+        "merchant_type": 6,
+        "eptX": "vqtpiBh/V44zt07o/shTvg==",
+        "refresh_type": 0,
+        "org": 2,
+        "is_long_img": 0,
+        "not_arrival": 7,
+        "image_url": "https://img.pddpic.com/mms-material-img/2024-12-27/c155af49-6ed5-4f0c-a6a9-b04c112a0c3a.jpeg.a.jpeg",
+        "real_no_result": false,
+        "stage": "1",
+        "ad_first": 0,
+        "price_type": 0,
+        "style": 0,
+        "page": 1,
+        "rn": "d400776d29e99ad1b9760af587d3beb7",
+        "idx": 199,
+        "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+        "ts": 1756302896130,
+        "image_select": 1
+      },
+      "price_type": 0
+    }
+  ],
+  "recent_query_box": {
+    "fallback_url": "",
+    "url": "https://img.pddpic.com/mms-material-img/2020-09-02/b072be20-b778-47c6-b8d7-10bfe8b5c6dc.jpeg.a.jpeg"
+  },
+  "p_search": {
+    "refresh_type": 0,
+    "list_id": "ffe4jt0yfc",
+    "org": 2,
+    "RStyle": 0,
+    "risk_event_id": "69eceb24834d11f0bbb63dcbdff582a5",
+    "real_no_result": false,
+    "stage": "1",
+    "style": 0,
+    "is_qc": false,
+    "page": 1,
+    "rn": "d400776d29e99ad1b9760af587d3beb7",
+    "request_id": "36b4a1d4e2a58ac0b6cb915800b6d85a",
+    "group": "baidu",
+    "ts": 1756302896130,
+    "s2": "s2_ab",
+    "remoteRegionType": 0
+  },
+  "style": 0,
+  "goods_type": 1,
+  "need_ad_logo": false,
+  "rn": "d400776d29e99ad1b9760af587d3beb7",
+  "flip": "0;0;0;0;7233fd43-181f-abd7-d791-d0b15c7ce59f;/200;0;0;d400776d29e99ad1b9760af587d3beb7"
+}
